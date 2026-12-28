@@ -2,12 +2,8 @@
   <a href="https://muhammad-umar-three.vercel.app/"><img src="./banner.jpg" alt="Muhammad Umar — AI agents and web development" width="100%"></a>
 </p>
 
-<h2 align="center">Hi, I’m Umar.</h2>
-
-<p align="center">
-  I build AI assistants and websites with Python and JavaScript.<br>
-  I’m especially interested in how creators can edit video and graphics by describing what they want to change.
-</p>
+<p align="center">I'm Umar. I build AI assistants and websites with Python and JavaScript.<br>
+My favorite challenge is helping creators edit videos and graphics in their own words.</p>
 
 <p align="center">
   <a href="https://muhammad-umar-three.vercel.app/"><img src="./portfolio.svg" alt="Visit my portfolio" height="34"></a>
@@ -15,17 +11,23 @@
   <a href="https://www.linkedin.com/in/muhammad-umar-a38b65330/"><img src="./linkedin.svg" alt="Connect on LinkedIn" height="34"></a>
 </p>
 
-### Selected projects
+<h2>Selected projects</h2>
 
-| Project | What I worked on |
-| --- | --- |
-| **EditAgent** | A chat interface for editing video in Premiere Pro and graphics in Illustrator. |
-| **FRIDAY** | A desktop assistant that brings chats, files, reminders and tasks into one workspace. |
-| **MYRAA** | An AI companion with an on-screen character, voice controls and text chat. |
+<h3>EditAgent</h3>
 
-[See project screenshots in my portfolio →](https://muhammad-umar-three.vercel.app/#work)
+<p>Describe an edit in chat to change a video in Adobe Premiere Pro or a graphic in Adobe Illustrator.</p>
 
-### Tools I use
+<h3>FRIDAY</h3>
 
-**Development** · Python, JavaScript, HTML, CSS, WordPress  
-**Design and publishing** · Canva, Cloudflare, SEO
+<p>A desktop assistant that keeps your chats, files, reminders, and tasks in one place.</p>
+
+<h3>MYRAA</h3>
+
+<p>An on-screen AI companion you can talk to by voice or text.</p>
+
+<p><a href="https://muhammad-umar-three.vercel.app/#work">View project screenshots →</a></p>
+
+<h2>Tools I use</h2>
+
+<p><strong>Development</strong> &nbsp; <code>Python</code> <code>JavaScript</code> <code>HTML</code> <code>CSS</code> <code>WordPress</code></p>
+<p><strong>Design and publishing</strong> &nbsp; <code>Canva</code> <code>Cloudflare</code> <code>SEO</code></p>
